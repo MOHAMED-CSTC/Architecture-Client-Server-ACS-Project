@@ -577,27 +577,5 @@ Chaque membre peut contribuer à :
 - [T-SQL Reference](https://docs.microsoft.com/fr-fr/sql/t-sql/language-reference)
 - [Triggers](https://docs.microsoft.com/fr-fr/sql/t-sql/statements/create-trigger-transact-sql)
 
----
 
-## ✅ CHECKLIST DE LIVRAISON
 
-- [x] Base de données créée et alimentée
-- [x] Architecture 3-tiers respectée
-- [x] ADO.Net utilisé (SqlConnection, SqlCommand, SqlDataReader)
-- [x] CRUD complet pour toutes les entités
-- [x] Validation métier dans BLL
-- [x] Interface Windows Forms fonctionnelle
-- [x] Gestion automatique des stocks (trigger)
-- [x] Système d'authentification
-- [x] Documentation README complète
-- [ ] Tests unitaires (bonus)
-- [ ] Rapport de projet (à rédiger)
-- [ ] Présentation PowerPoint (à préparer)
-
----
-
-## 📅 DATE DE RENDU : 02/01/2026
-
-**Bon courage pour votre projet ! 🚀**
-
-Pour toute question, référez-vous au code commenté ou aux concepts du cours.
