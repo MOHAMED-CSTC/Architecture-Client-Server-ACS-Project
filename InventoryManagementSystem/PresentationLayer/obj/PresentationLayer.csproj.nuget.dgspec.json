@@ -1,0 +1,121 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\ETUDE\\ACS\\InventoryManagementSystem\\PresentationLayer\\PresentationLayer.csproj": {}
+  },
+  "projects": {
+    "D:\\ETUDE\\ACS\\InventoryManagementSystem\\BusinessLogicLayer\\BusinessLogicLayer.csproj": {
+      "restore": {
+        "projectUniqueName": "D:\\ETUDE\\ACS\\InventoryManagementSystem\\BusinessLogicLayer\\BusinessLogicLayer.csproj",
+        "projectName": "BusinessLogicLayer",
+        "projectPath": "D:\\ETUDE\\ACS\\InventoryManagementSystem\\BusinessLogicLayer\\BusinessLogicLayer.csproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "net48": {
+            "projectReferences": {
+              "D:\\ETUDE\\ACS\\InventoryManagementSystem\\DataAccessLayer\\DataAccessLayer.csproj": {
+                "projectPath": "D:\\ETUDE\\ACS\\InventoryManagementSystem\\DataAccessLayer\\DataAccessLayer.csproj"
+              }
+            }
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    },
+    "D:\\ETUDE\\ACS\\InventoryManagementSystem\\DataAccessLayer\\DataAccessLayer.csproj": {
+      "restore": {
+        "projectUniqueName": "D:\\ETUDE\\ACS\\InventoryManagementSystem\\DataAccessLayer\\DataAccessLayer.csproj",
+        "projectName": "DataAccessLayer",
+        "projectPath": "D:\\ETUDE\\ACS\\InventoryManagementSystem\\DataAccessLayer\\DataAccessLayer.csproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "net48": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    },
+    "D:\\ETUDE\\ACS\\InventoryManagementSystem\\PresentationLayer\\PresentationLayer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\ETUDE\\ACS\\InventoryManagementSystem\\PresentationLayer\\PresentationLayer.csproj",
+        "projectName": "PresentationLayer",
+        "projectPath": "D:\\ETUDE\\ACS\\InventoryManagementSystem\\PresentationLayer\\PresentationLayer.csproj",
+        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
+        "outputPath": "D:\\ETUDE\\ACS\\InventoryManagementSystem\\PresentationLayer\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "D:\\ETUDE\\ACS\\InventoryManagementSystem\\BusinessLogicLayer\\BusinessLogicLayer.csproj": {
+                "projectPath": "D:\\ETUDE\\ACS\\InventoryManagementSystem\\BusinessLogicLayer\\BusinessLogicLayer.csproj"
+              },
+              "D:\\ETUDE\\ACS\\InventoryManagementSystem\\DataAccessLayer\\DataAccessLayer.csproj": {
+                "projectPath": "D:\\ETUDE\\ACS\\InventoryManagementSystem\\DataAccessLayer\\DataAccessLayer.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.9.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
